@@ -1,0 +1,5 @@
+**# Welcome to the Maven-Camel wiki!**
+This project is created by :D. Khatri
+                For: Java - Spring framework
+                Status: Progress...
+                
